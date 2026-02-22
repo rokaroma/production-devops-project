@@ -1,0 +1,73 @@
+<svg width="1200" height="800" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Background -->
+  <rect width="1200" height="800" fill="#f5f7fa"/>
+
+  <!-- GitHub -->
+  <rect x="500" y="30" width="200" height="60" fill="#24292e" rx="10"/>
+  <text x="600" y="65" fill="white" font-size="18" text-anchor="middle">GitHub</text>
+
+  <!-- GitHub Actions -->
+  <rect x="500" y="120" width="200" height="60" fill="#2088FF" rx="10"/>
+  <text x="600" y="155" fill="white" font-size="16" text-anchor="middle">GitHub Actions</text>
+
+  <!-- Arrow Down -->
+  <line x1="600" y1="90" x2="600" y2="120" stroke="black" stroke-width="2"/>
+  <line x1="600" y1="180" x2="600" y2="230" stroke="black" stroke-width="2"/>
+
+  <!-- ECR -->
+  <rect x="500" y="230" width="200" height="60" fill="#FF9900" rx="10"/>
+  <text x="600" y="265" fill="white" font-size="16" text-anchor="middle">Amazon ECR</text>
+
+  <!-- VPC -->
+  <rect x="100" y="320" width="1000" height="420" fill="#e3f2fd" stroke="#2196f3" stroke-width="3"/>
+  <text x="600" y="350" font-size="20" text-anchor="middle" fill="#0d47a1">AWS VPC (Multi-AZ)</text>
+
+  <!-- Public Subnet -->
+  <rect x="150" y="380" width="900" height="100" fill="#bbdefb" stroke="#1976d2"/>
+  <text x="600" y="405" font-size="16" text-anchor="middle">Public Subnet</text>
+
+  <!-- ALB -->
+  <rect x="250" y="420" width="200" height="40" fill="#ff7043" rx="8"/>
+  <text x="350" y="445" font-size="14" text-anchor="middle" fill="white">Load Balancer</text>
+
+  <!-- NAT -->
+  <rect x="750" y="420" width="200" height="40" fill="#ff7043" rx="8"/>
+  <text x="850" y="445" font-size="14" text-anchor="middle" fill="white">NAT Gateway</text>
+
+  <!-- EKS Cluster -->
+  <rect x="250" y="500" width="700" height="180" fill="#c8e6c9" stroke="#2e7d32" stroke-width="2"/>
+  <text x="600" y="525" font-size="18" text-anchor="middle">Amazon EKS Cluster</text>
+
+  <!-- Worker Nodes -->
+  <rect x="320" y="560" width="200" height="60" fill="#66bb6a" rx="8"/>
+  <text x="420" y="595" font-size="14" text-anchor="middle" fill="white">Worker Node (AZ1)</text>
+
+  <rect x="680" y="560" width="200" height="60" fill="#66bb6a" rx="8"/>
+  <text x="780" y="595" font-size="14" text-anchor="middle" fill="white">Worker Node (AZ2)</text>
+
+  <!-- HPA -->
+  <text x="600" y="650" font-size="14" text-anchor="middle" fill="#1b5e20">
+    Horizontal Pod Autoscaler (Min:2 Max:6)
+  </text>
+
+  <!-- S3 -->
+  <rect x="120" y="550" width="100" height="50" fill="#ffb74d" rx="8"/>
+  <text x="170" y="580" font-size="12" text-anchor="middle">S3 (State)</text>
+
+  <!-- DynamoDB -->
+  <rect x="120" y="620" width="100" height="50" fill="#ffb74d" rx="8"/>
+  <text x="170" y="650" font-size="12" text-anchor="middle">DynamoDB</text>
+
+  <!-- Monitoring -->
+  <rect x="980" y="550" width="100" height="50" fill="#ab47bc" rx="8"/>
+  <text x="1030" y="580" font-size="12" text-anchor="middle" fill="white">Prometheus</text>
+
+  <rect x="980" y="620" width="100" height="50" fill="#8e24aa" rx="8"/>
+  <text x="1030" y="650" font-size="12" text-anchor="middle" fill="white">Grafana</text>
+
+  <!-- CloudWatch -->
+  <rect x="980" y="690" width="100" height="40" fill="#ffa726" rx="8"/>
+  <text x="1030" y="715" font-size="12" text-anchor="middle">CloudWatch</text>
+
+</svg>
